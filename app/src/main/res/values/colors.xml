@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="biru">#1E88E5</color>
+    <color name="oren">#FF9800</color>
+    <color name="putih">#FFFFFF</color>
+    <color name="abu">#895050</color>
+    <color name="hitam">#332323</color>
+    <color name="abu_tua">#757575</color>
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary">#2196F3</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="text_dark">#333333</color>
+    <color name="text_gray">#666666</color>
+    <color name="card_background">#F8F9FA</color>
+    <color name="error_red">#4070A1</color>
+    <color name="merah">#CB271B</color>
+    <color name="primary_blue_light">#E3F2FD</color>
+
+
+
+    <!-- Material Design Palette - Blue Primary -->
+    <color name="md_blue_900">#0D47A1</color>
+    <color name="md_blue_700">#1976D2</color>
+    <color name="md_blue_500">#2196F3</color>
+    <color name="md_blue_300">#64B5F6</color>
+    <color name="md_blue_100">#BBDEFB</color>
+    
+    <!-- Material Design Palette - Yellow Accent -->
+    <color name="md_yellow_700">#FFA000</color>
+    <color name="md_yellow_500">#FFC107</color>
+    <color name="md_yellow_300">#FFD54F</color>
+    
+    <!-- Semantic Colors -->
+    <color name="background_main">#F5F5F5</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Premium Dashboard Wali Colors -->
+    <color name="header_blue_start">#0B3A7B</color>
+    <color name="header_blue_end">#1E75E4</color>
+    <color name="accent_teal">#0FB9B1</color>
+    <color name="accent_teal_light">#E0F5F4</color>
+</resources>

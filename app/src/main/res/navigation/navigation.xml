@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/homeGuruFragment">
+    <activity
+        android:id="@+id/mainActivity2"
+        android:name="com.example.projec.MainActivity"
+        android:label="activity_main"
+        tools:layout="@layout/activity_main" />
+    <fragment
+        android:id="@+id/homeGuruFragment"
+        android:name="com.example.projec.HomeGuruFragment"
+        android:label="fragment_home_guru"
+        tools:layout="@layout/fragment_home_guru" >
+        <action
+            android:id="@+id/action_homeGuruFragment_to_tampilTitipanBarangFragment"
+            app:destination="@id/tampilTitipanBarangFragment" />
+        <action
+            android:id="@+id/action_homeGuruFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_homeGuruFragment_to_tambahTitipanBarangFragment"
+            app:destination="@id/tambahTitipanBarangFragment" />
+        <action
+            android:id="@+id/action_homeGuruFragment_to_riwayatPenjualanFragment"
+            app:destination="@id/riwayatPenjualanFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/tampilTitipanBarangFragment"
+        android:name="com.example.projec.TampilTitipanBarangFragment"
+        android:label="fragment_tampil_titipan_barang"
+        tools:layout="@layout/fragment_tampil_titipan_barang" >
+        <action
+            android:id="@+id/action_tampilTitipanBarangFragment_to_tambahTitipanBarangFragment"
+            app:destination="@id/tambahTitipanBarangFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.projec.ProfileFragment"
+        android:label="ProfileFragment"
+        tools:layout="@layout/fragment_profile" >
+        <action
+            android:id="@+id/action_profileFragment_to_homeGuruFragment"
+            app:destination="@id/homeGuruFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tambahTitipanBarangFragment"
+        android:name="com.example.projec.TambahTitipanBarangFragment"
+        android:label="fragment_tambah_titipan_barang"
+        tools:layout="@layout/fragment_tambah_titipan_barang" >
+        <action
+            android:id="@+id/action_tambahTitipanBarangFragment_to_homeGuruFragment"
+            app:destination="@id/homeGuruFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/riwayatPenjualanFragment"
+        android:name="com.example.projec.RiwayatPenjualanFragment"
+        android:label="fragment_riwayat_penjualan"
+        tools:layout="@layout/fragment_riwayat_penjualan" />
+
+    <!-- Fragment Pegawai -->
+    <fragment
+        android:id="@+id/homePegawaiFragment"
+        android:name="com.example.projec.HomePegawaiFragment"
+        android:label="Home Pegawai"
+        tools:layout="@layout/fragment_home_pegawai" >
+        <action
+            android:id="@+id/action_homePegawaiFragment_to_historyBarangPegawaiFragment"
+            app:destination="@id/historyBarangPegawaiFragment" />
+        <action
+            android:id="@+id/action_homePegawaiFragment_to_cekBarangPegawaiFragment"
+            app:destination="@id/cekBarangPegawaiFragment" />
+        <action
+            android:id="@+id/action_homePegawaiFragment_to_cekKartuSantriFragment"
+            app:destination="@id/cekKartuSantriFragment" />
+        <action
+            android:id="@+id/action_homePegawaiFragment_to_detailProdukFragment"
+            app:destination="@id/detailProdukFragment" />
+        <action
+            android:id="@+id/action_homePegawaiFragment_to_riwayatPenjualanFragment"
+            app:destination="@id/riwayatPenjualanFragment" />
+        <action
+            android:id="@+id/action_homePegawaiFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_homePegawaiFragment_to_cartFragment"
+            app:destination="@id/cartFragment" />
+    </fragment>
+    
+    <fragment
+        android:id="@+id/detailProdukFragment"
+        android:name="com.example.projec.DetailProdukFragment"
+        android:label="Detail Produk"
+        tools:layout="@layout/fragment_detail_produk" >
+        <action
+            android:id="@+id/action_detailProdukFragment_to_strukDigitalFragment"
+            app:destination="@id/strukDigitalFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historyBarangPegawaiFragment"
+        android:name="com.example.projec.HistoryBarangPegawaiFragment"
+        android:label="History Barang Pegawai"
+        tools:layout="@layout/fragment_history_pegawai" />
+
+    <fragment
+        android:id="@+id/cekBarangPegawaiFragment"
+        android:name="com.example.projec.CekBarangPegawaiFragment"
+        android:label="Cek Barang Pegawai"
+        tools:layout="@layout/fragment_cek_barang_pegawai" />
+
+    <fragment
+        android:id="@+id/cekKartuSantriFragment"
+        android:name="com.example.projec.CekKartuSantriFragment"
+        android:label="Cek Kartu Santri"
+        tools:layout="@layout/fragment_cek_kartu_santri" />
+
+    <fragment
+        android:id="@+id/strukDigitalFragment"
+        android:name="com.example.projec.StrukDigitalFragment"
+        android:label="Struk Digital"
+        tools:layout="@layout/fragment_struk_digital" />
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.projec.CartFragment"
+        android:label="Keranjang Belanja"
+        tools:layout="@layout/fragment_cart" >
+        <action
+            android:id="@+id/action_cartFragment_to_strukDigitalFragment"
+            app:destination="@id/strukDigitalFragment" />
+    </fragment>
+</navigation>
